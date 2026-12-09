@@ -1,0 +1,20 @@
+# Nightripper Studios
+
+> Nightripper Studios helps businesses improve their websites, customer journeys, AI workflows, automation, Python development and operating systems. It is the studio of Night Ripper LLC in Minneapolis, Minnesota.
+
+## What the studio builds
+
+- Websites: designed and built from scratch.
+- Search and AI answers: SEO, AIO (AI answer optimization) and Google Business Profile.
+- Automation and AI workflows: intake, follow-up, reporting and the handoffs between tools.
+- Python and business systems: custom software, reporting on a business's own data, and camera analytics.
+
+## Work
+
+- A live website for a Minneapolis R&B and funk band.
+- Two website concepts for a physician-led coaching practice and its training academy.
+
+## Contact
+
+- Start a conversation: https://nightripperr.github.io/#contact
+- Location: Minneapolis, Minnesota
