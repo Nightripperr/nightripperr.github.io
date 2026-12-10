@@ -1,30 +1,3 @@
 # Nightripper Studios
 
-> Nightripper Studios helps businesses improve their websites, customer journeys, AI workflows, automation, Python development and operating systems. It is the studio of Night Ripper LLC in Minneapolis, Minnesota.
-
-## What the studio builds
-
-- Websites: designed and built from scratch.
-- Search and AI answers: SEO, AIO (AI answer optimization) and Google Business Profile.
-- Automation and AI workflows: intake, follow-up, reporting and the handoffs between tools.
-- Python and business systems: custom software, reporting on a business's own data, and camera analytics.
-
-## By company size
-
-- Small (up to about 20 people): a website, search and AI-answer visibility, Claude set up with skills written for the business, and automated follow-up.
-- Mid-size (about 20 to 200 people): connectors between existing systems, a shared library of skills, agents for busy desks, and team training.
-- Large (200 and up, or several locations): rollout planning, deployment through Amazon Bedrock or Google Cloud, evaluations for AI work, and internal tools and agent teams.
-
-## Training
-
-- The studio is working through Anthropic's Claude Academy coursework (in progress, December 2026). Nightripper Studios is independent and is not affiliated with or endorsed by Anthropic.
-
-## Work
-
-- A live website for a Minneapolis R&B and funk band.
-- Two website concepts for a physician-led coaching practice and its training academy.
-
-## Contact
-
-- Start a conversation: https://nightripperr.github.io/#contact
-- Location: Minneapolis, Minnesota
+This site is private.
